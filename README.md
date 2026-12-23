@@ -59,6 +59,12 @@ Read **CONTRIBUTING.md** before opening a pull request.
 </a>
 </td>
 <td align='center' width='120px'>
+<a href='https://github.com/Ria0408'>
+<img src='https://avatars.githubusercontent.com/u/192696906?v=4' width='80px' style='border-radius:70%'><br>
+<sub><b>Ria0408</b></sub>
+</a>
+</td>
+<td align='center' width='120px'>
 <a href='https://github.com/Aayushdt'>
 <img src='https://github.com/Aayushdt.png' width='80px' style='border-radius:50%'><br>
 <sub><b>Aayushdt</b></sub>
